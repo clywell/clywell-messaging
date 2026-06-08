@@ -4,9 +4,9 @@
     </PropertyGroup>
 
     <ItemGroup Label="Clywell packages">
-        <PackageVersion Include="Clywell.Primitives" Version="1.2.0" />
+        <PackageVersion Include="Clywell.Primitives" Version="1.2.1" />
         <PackageVersion Include="Clywell.Core.Data" Version="2.2.0" />
-        <PackageVersion Include="Clywell.Core.Data.EntityFramework" Version="2.2.1" />
+        <PackageVersion Include="Clywell.Core.Data.EntityFramework" Version="2.2.2" />
     </ItemGroup>
 
     <ItemGroup Label="EF Core">
